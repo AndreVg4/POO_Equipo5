@@ -1,37 +1,22 @@
 #ifndef SENSOR_DS18B20_H
 #define SENSOR_DS18B20_H
 
+#include <Arduino.h>
 #include <OneWire.h>
 #include <DallasTemperature.h>
-
 #include "SensorBase.h"
 
 class SensorDS18B20 : public SensorBase {
-
 private:
-
-    OneWire oneWire;
-
-    DallasTemperature sensor;
-
+    DallasTemperature* busComun;
     DeviceAddress direccion;
-
-    float temperatura;
+    float ultimaTemperatura;
 
 public:
-
-    SensorDS18B20(
-        uint8_t pin,
-        const DeviceAddress addr
-    );
-
+    SensorDS18B20(DallasTemperature* dt, const uint8_t* addr);
     bool begin() override;
-
     float leer() override;
-
-    float getTemperatura();
-
-    void setTemperatura(float valor);
+    float getUltimaTemperatura() const;
 };
 
 #endif
