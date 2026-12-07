@@ -1,51 +1,54 @@
-#include <Arduino.h>
-
 #include "GestorAlarmas.h"
+#include "ConfigHardware.h"
 
-GestorAlarmas::GestorAlarmas(
-int verde,
-int rojo,
-int buzz)
-{
-    ledVerde = verde;
-    ledRojo = rojo;
-    buzzer = buzz;
+GestorAlarmas::GestorAlarmas(uint8_t verde, uint8_t rojo, uint8_t buzzer, uint8_t pwmPin, uint8_t canal)
+    : pinVerde(verde), pinRojo(rojo), pinBuzzer(buzzer), pinPwm(pwmPin),
+      canalPwm(canal), estadoManual(FORZADO_AUTO) {}
+
+void GestorAlarmas::begin() {
+    pinMode(pinVerde, OUTPUT);
+    pinMode(pinRojo, OUTPUT);
+    pinMode(pinBuzzer, OUTPUT);
+
+    ledcSetup(canalPwm, PWM_FREQ, PWM_RESOLUCION);
+    ledcAttachPin(pinPwm, canalPwm);
+    ledcWrite(canalPwm, 0);
+
+    aplicarSalidas(false);
 }
 
-void GestorAlarmas::begin()
-{
-    pinMode(
-        ledVerde,
-        OUTPUT
-    );
-
-    pinMode(
-        ledRojo,
-        OUTPUT
-    );
-
-    pinMode(
-        buzzer,
-        OUTPUT
-    );
+void GestorAlarmas::aplicarSalidas(bool activo) {
+    if (activo) {
+        digitalWrite(pinVerde, LOW);
+        digitalWrite(pinRojo, HIGH);
+        digitalWrite(pinBuzzer, HIGH);
+    } else {
+        digitalWrite(pinVerde, HIGH);
+        digitalWrite(pinRojo, LOW);
+        digitalWrite(pinBuzzer, LOW);
+    }
 }
 
-void GestorAlarmas::normal()
-{
-    digitalWrite(ledVerde,HIGH);
-    digitalWrite(ledRojo,LOW);
-    digitalWrite(buzzer,LOW);
+void GestorAlarmas::actualizarEstadoTermico(bool fueraDeRango) {
+    if (estadoManual == FORZADO_ACTIVO) {
+        aplicarSalidas(true);
+    } else if (estadoManual == FORZADO_INACTIVO) {
+        aplicarSalidas(false);
+    } else {
+        aplicarSalidas(fueraDeRango);
+    }
 }
 
-void GestorAlarmas::alarma()
-{
-    digitalWrite(ledVerde,LOW);
-    digitalWrite(ledRojo,HIGH);
-    digitalWrite(buzzer,HIGH);
+void GestorAlarmas::forzarAlarma() {
+    estadoManual = FORZADO_ACTIVO;
+    aplicarSalidas(true);
 }
 
-void GestorAlarmas::ajustarPWM(int valor) //Nuevo método para regular la potencia de buzzer
-{
-    valor=constrain(valor, 0, 255);
-    analogWrite(buzzer, valor)
+void GestorAlarmas::quitarAlarma() {
+    estadoManual = FORZADO_INACTIVO;
+    aplicarSalidas(false);
+}
+
+void GestorAlarmas::setPwm(uint8_t duty) {
+    ledcWrite(canalPwm, duty);
 }
