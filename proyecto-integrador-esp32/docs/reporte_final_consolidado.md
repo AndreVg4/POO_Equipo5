@@ -264,8 +264,7 @@ permitiendo desacoplar la lógica del sistema de las implementaciones particular
 
 # 9. UML Final
 
-![UML](/diagrams/UML_Clases_Final.png)
-
+![UML](diagrams/UML_Clases_Final.png)
 
 ---
 
@@ -311,9 +310,8 @@ Verifica el rango operativo definido para la cadena de frío.
 
 Insertar evidencia:
 
-```text
-../diagrams/pruebas_unitarias.png
-```
+![pruebas](diagrams/HMI_Etapa3.png)
+
 
 ---
 
@@ -393,7 +391,7 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard](HMI_Etapa3.png)
+![Dashboard](diagrams/HMI_Etapa3.png)
 
 ---
 
@@ -404,6 +402,7 @@ Interna: 7.12 Externa: 23.56
 # 15. Video Demostrativo
 
 Enlace:
+
 https://drive.google.com/file/d/1FFuMnK7G3jpcbCYEjmIcRjAyryCU4vRI/view?usp=sharing
 
 ---
