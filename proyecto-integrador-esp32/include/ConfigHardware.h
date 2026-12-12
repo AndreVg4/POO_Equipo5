@@ -12,7 +12,7 @@
 #define PIN_BUZZER           25
 
 // Actuador PWM (Peltier / Ventilación)
-#define PIN_PWM_ACTUADOR     18
+#define PIN_PWM_ACTUADOR     16 
 #define PWM_CANAL            0
 #define PWM_FREQ             5000
 #define PWM_RESOLUCION       8
