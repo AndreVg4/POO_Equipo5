@@ -346,7 +346,7 @@ Estas lecturas demuestran el correcto funcionamiento de los dos sensores identif
 
 
 
-![Monitor_serie](../diagrams/Monitor_Serie.png)
+![Monitor_serie](../img/diagrams/Monitor_Serie.png)
 
 (Errores por falla en el modulo microSD, se cambiara de moduLo para la siguiente etapa)
 
@@ -356,7 +356,7 @@ Estas lecturas demuestran el correcto funcionamiento de los dos sensores identif
 
 ### Circuito:
 
-![Circuito_Etapa2](../diagrams/Circuito_Etapa2.jpeg)
+![Circuito_Etapa2](../img/diagrams/Circuito_Etapa2.jpeg)
 
 ---
 
@@ -393,7 +393,7 @@ Todos los casos de prueba fueron ejecutados satisfactoriamente.
 
 ### Caprtura de la terminal:
 
-![Pruebas_Etapa2](../diagrams/Prueba_Etapa2.png)
+![Pruebas_Etapa2](../imgdiagrams/Prueba_Etapa2.png)
 
 ---
 
