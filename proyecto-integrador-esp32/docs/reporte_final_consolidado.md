@@ -384,7 +384,7 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard_funcionando](../diagrams/img/Dashboard_Funcionando.png)
+![Dashboard_funcionando](../diagrams/img/Dashboard_Funcionando.jpeg)
 
 ---
 
