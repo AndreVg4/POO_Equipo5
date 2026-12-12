@@ -71,7 +71,7 @@ Aplicación desarrollada en Python para supervisión y control remoto.
 
 # UML Final
 
-diagrams/uml_clases_v3.png
+![Dashboard](diagrams/UML_Clases_Final.png)
 
 ---
 
