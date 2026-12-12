@@ -274,8 +274,7 @@ README.md
 diagrams/Monitor_serial_Etapa3.png
 
 ## Circuito
-
-diagrams/Circuito_Etapa3.jpg
+![Circuito](diagrams/Circuito_final.jpeg)
 
 ---
 
