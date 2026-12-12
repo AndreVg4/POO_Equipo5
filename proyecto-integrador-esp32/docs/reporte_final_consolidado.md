@@ -384,7 +384,7 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard](../diagrams/HMI_Etapa3.png)
+![Dashboard_funcionando](../diagrams/HMI_Etapa3.png)
 
 ---
 
