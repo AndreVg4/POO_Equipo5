@@ -1,33 +1,59 @@
 #include <Arduino.h>
+#include <OneWire.h>
+#include <DallasTemperature.h>
 
-#include "CadenaFrioESP32.h"
+#include "ConfigHardware.h"
+#include "SensorDS18B20.h"
+#include "GestorAlarmas.h"
+#include "RegistroSD.h"
+#include "SistemaControl.h"
 
-CadenaFrioESP32 sistema;
+// Direcciones físicas 64-bit del bus OneWire
+const DeviceAddress ADDR_INTERNO = {
+    0x28, 0xFF, 0xE5, 0x33, 0x62, 0x14, 0x03, 0x5F
+};
 
-void setup()
-{
+const DeviceAddress ADDR_EXTERNO = {
+    0x28, 0xC0, 0xB7, 0xB1, 0x00, 0x00, 0x00, 0x81
+};
+
+// Capa de bus compartido OneWire
+OneWire oneWireBus(PIN_ONEWIRE);
+DallasTemperature dallasSensors(&oneWireBus);
+
+// Instanciación de objetos derivados
+SensorDS18B20 sensorInt(&dallasSensors, ADDR_INTERNO);
+SensorDS18B20 sensorExt(&dallasSensors, ADDR_EXTERNO);
+RegistroSD registroSD(PIN_SD_CS, TEMP_MINIMA, TEMP_MAXIMA);
+GestorAlarmas alarmas(PIN_LED_VERDE, PIN_LED_ROJO, PIN_BUZZER, PIN_PWM_ACTUADOR, PWM_CANAL);
+
+// Inyección de dependencias mediante punteros a las clases base
+SistemaControl sistema(
+    &sensorInt,
+    &sensorExt,
+    &registroSD,
+    &alarmas,
+    &dallasSensors,
+    TEMP_MINIMA,
+    TEMP_MAXIMA
+);
+
+void setup() {
     Serial.begin(115200);
-
+    dallasSensors.begin();
     sistema.begin();
 }
 
-void loop()
-{
-    static unsigned long ultimo = 0;
+void loop() {
+    // Bucle continuo para respuesta en tiempo real a comandos de la HMI
+    sistema.procesarComandosSerial();
 
-    if(
-        millis() - ultimo
-        >= 5000
-    )
-    {
+    // Muestreo temporal no bloqueante con millis()
+    static unsigned long marcaTiempo = 0;
+    const unsigned long INTERVALO_MS = 5000;
+
+    if (millis() - marcaTiempo >= INTERVALO_MS) {
+        marcaTiempo = millis();
         sistema.actualizar();
-
-        ultimo = millis();
     }
-    
-    if (Serial.available() > 0){
-        String cmd = Serial.readStringUntil('\n');
-        sistema.procesarComando(cmd);
-    }
-    
 }
