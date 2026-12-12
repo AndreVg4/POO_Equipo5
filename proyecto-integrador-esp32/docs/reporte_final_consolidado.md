@@ -264,14 +264,14 @@ permitiendo desacoplar la lógica del sistema de las implementaciones particular
 
 # 9. UML Final
 
-![UML](diagrams/UML_Clases_Final.png)
+![UML](/diagrams/UML_Clases_Final.png)
 
 
 ---
 
 # 10. Diagrama de Conexiones
 
-![Diagrama](diagrams/Diagrama_Final.png)
+![Diagrama](/diagrams/Diagrama_Final.png)
 
 ---
 
