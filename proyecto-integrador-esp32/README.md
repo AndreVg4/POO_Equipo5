@@ -267,7 +267,7 @@ README.md
 
 ## Dashboard
 
-![Dashboard](driagrams/HMI_Etapa3.png)
+![Dashboard](diagrams/HMI_Etapa3.png)
 
 ## Monitor Serial
 
