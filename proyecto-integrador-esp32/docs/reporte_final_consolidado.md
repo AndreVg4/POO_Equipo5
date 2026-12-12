@@ -264,13 +264,13 @@ permitiendo desacoplar la lógica del sistema de las implementaciones particular
 
 # 9. UML Final
 
-![UML](diagrams/UML_Clases_Final.png)
+![UML](../diagrams/UML_Clases_Final.png)
 
 ---
 
 # 10. Diagrama de Conexiones
 
-![Diagrama](/diagrams/Diagrama_Final.png)
+![Diagrama](../diagrams/Diagrama_Final.png)
 
 ---
 
@@ -310,23 +310,16 @@ Verifica el rango operativo definido para la cadena de frío.
 
 Insertar evidencia:
 
-![pruebas](diagrams/HMI_Etapa3.png)
+
+![Pruebas_Etapa2](../diagrams/Prueba_Etapa2.png)
 
 
 ---
 
 # 12. Dashboard HMI
 
-La interfaz implementada permite:
 
-- Visualizar temperaturas internas y externas.
-- Conectarse al ESP32 mediante UART.
-- Mostrar una bitácora de eventos.
-- Activar alarmas manualmente.
-- Enviar comandos PWM.
-- Mostrar el estado del sistema en tiempo real.
-
-![Dashboard](diagrams/HMI_Etapa3.png)
+![Dashboard](../diagrams/HMI_Etapa3.png)
 
 ---
 
@@ -391,13 +384,13 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard](diagrams/HMI_Etapa3.png)
+![Dashboard](../diagrams/HMI_Etapa3.png)
 
 ---
 
 ## Circuito Físico
 
-![Circuito](diagrams/Circuito_final.jpeg)
+![Circuito](../diagrams/Circuito_final.jpeg)
 
 # 15. Video Demostrativo
 
