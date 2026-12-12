@@ -270,7 +270,7 @@ permitiendo desacoplar la lógica del sistema de las implementaciones particular
 
 # 10. Diagrama de Conexiones
 
-![Diagrama](../diagrams/Diagrama_Final.png)
+![Diagrama](../diagrams/img/Diagrama_Final.png)
 
 ---
 
@@ -311,7 +311,7 @@ Verifica el rango operativo definido para la cadena de frío.
 Insertar evidencia:
 
 
-![Pruebas_Etapa2](../diagrams/Prueba_Etapa2.png)
+![Pruebas_Etapa2](../diagrams/img/Prueba_Etapa2.png)
 
 
 ---
@@ -319,7 +319,7 @@ Insertar evidencia:
 # 12. Dashboard HMI
 
 
-![Dashboard](../diagrams/HMI_Etapa3.png)
+![Dashboard](../diagrams/img/HMI_Etapa3.png)
 
 ---
 
@@ -367,7 +367,7 @@ Mensajes de eventos:
 
 ## Monitor Serial
 
-![Monitor Serie](Monitor_Serie.png)
+![Monitor Serie](../diagrams/img/Monitor_Serie.png)
 
 
 Ejemplo:
@@ -384,13 +384,13 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard_funcionando](../diagrams/Dashboard_Funcionando.png)
+![Dashboard_funcionando](../diagrams/img/Dashboard_Funcionando.png)
 
 ---
 
 ## Circuito Físico
 
-![Circuito](../diagrams/Circuito_final.jpeg)
+![Circuito](../diagrams/img/Circuito_final.jpeg)
 
 # 15. Video Demostrativo
 
