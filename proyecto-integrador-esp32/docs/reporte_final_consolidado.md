@@ -392,15 +392,9 @@ Interna: 7.12 Externa: 23.56
 
 ![Circuito](../diagrams/img/Circuito_final.jpeg)
 
-# 15. Video Demostrativo
 
-Enlace:
 
-https://drive.google.com/file/d/1FFuMnK7G3jpcbCYEjmIcRjAyryCU4vRI/view?usp=sharing
-
----
-
-# 16. Estructura Final del Proyecto
+# 15. Estructura Final del Proyecto
 
 ```text
 Proyecto_integrador_POO/
@@ -429,7 +423,7 @@ README.md
 
 ---
 
-# 17. Conclusiones
+# 16. Conclusiones
 
 Se desarrolló exitosamente un sistema integral de monitoreo de cadena de frío basado en ESP32, aplicando principios de Programación Orientada a Objetos y una arquitectura modular compuesta por sensores, control y actuadores.
 
