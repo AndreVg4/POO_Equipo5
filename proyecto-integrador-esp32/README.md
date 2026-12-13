@@ -77,7 +77,8 @@ Aplicación desarrollada en Python para supervisión y control remoto.
 
 # Diagrama de Conexiones
 
-diagrams/Diagrama_Conexiones.png
+![Diagrama](../diagrams/img/Diagrama_Final.png)
+
 
 ---
 
