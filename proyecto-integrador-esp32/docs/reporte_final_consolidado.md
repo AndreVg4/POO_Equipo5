@@ -367,7 +367,7 @@ Mensajes de eventos:
 
 ## Monitor Serial
 
-![Monitor Serie](../diagrams/img/Monitor_Serie.png)
+![Monitor Serie](../diagrams/img/Monitor_final.png)
 
 
 Ejemplo:
@@ -384,15 +384,18 @@ Interna: 7.12 Externa: 23.56
 
 ## Dashboard HMI
 
-![Dashboard_funcionando](../diagrams/img/Dashboard_Funcionando.jpeg)
+![Dashboard_funcionando](../diagrams/img/Dashboard_Final.png)
 
 ---
 
 ## Circuito Físico
 
-![Circuito](../diagrams/img/Circuito_final.jpeg)
+![Circuito](../diagrams/img/circuito_fisico.jpeg)
 
+## Etapa de potencia para la celda peltier:
+![Circuito](../diagrams/img/circuito_potencia.jpeg)
 
+---
 
 # 15. Estructura Final del Proyecto
 
